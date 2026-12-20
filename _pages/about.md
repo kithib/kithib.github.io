@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently a Ph.D. student in Computing and Data Science at the **School of Computing and Data Science, The University of Hong Kong (HKU)**, advised by Prof. [Difan Zou](https://difanzou.github.io/).
+I am currently a Ph.D. student in Computing and Data Science at the **School of Computing and Data Science, The University of Hong Kong (HKU)**, advised by Prof. [Difan Zou](https://difanzou.github.io/). I earned my master’s degree in Computer Science from **Shenzhen University**, where Prof. [Fei Richard Yu](https://scholar.google.com/citations?user=zuGMGBoAAAAJ) was my advisor and Prof. [Yao Shu](https://yao.notion.site/) was my co-advisor.
 
 My research interests primarily lie in the **post-training of Large Language Models (LLMs)**, including Supervised Fine-Tuning (SFT), Prompt Optimization, and Reinforcement Learning (RL). Additionally, I am interested in the **theory of pre-training** and learning theories, such as Machine Learning Theory, Optimization Theory, and Reinforcement Learning Theory. I also study **learning across pre-training and post-training**, **test-time learning**, and **LLM-driven adaptive optimization for complex artifacts**. Recently, I have been working on **Self-Evolving Agents and Agentic Reinforcement Learning**, with a focus on solving harder problems, generating more human-readable and preference-aligned outputs, improving token efficiency, and developing theoretically grounded algorithms with optimization guarantees.
 
