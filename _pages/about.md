@@ -18,7 +18,7 @@ My English proficiency is demonstrated by an **IELTS overall band score of 7.0**
 
 My live [Google Scholar](https://scholar.google.com/citations?user=Dv8hrakAAAAJ) citation count: <a href="https://scholar.google.com/citations?user=Dv8hrakAAAAJ" title="Google Scholar citations"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fgoogle-scholar-badge.vercel.app%2Fcitations%3Fuser%3DDv8hrakAAAAJ&amp;cacheSeconds=43200" alt="Google Scholar citations" loading="lazy" style="vertical-align: middle;"></a>
 
-If you are interested in my research, please feel free to contact me via [![Email](https://img.shields.io/badge/Email-Contact_Me-blue?style=flat&logo=gmail&logoColor=white)](mailto:wcx1010465183@gmail.com).
+If you are interested in my research, please feel free to contact me via [![Email](https://img.shields.io/badge/Email-Contact_Me-blue?style=flat&logo=gmail&logoColor=white)](mailto:wcx1010465183@gmail.com) &nbsp; <a href="/files/Chenxing_Wei_CV.pdf" download="Chenxing_Wei_CV.pdf" style="display:inline-block;vertical-align:middle;background:#24566f;color:#fff;border-radius:3px;padding:0 8px;font:600 12px/20px Arial,sans-serif;text-decoration:none;">&darr; Download CV</a>
 
 <br/>
 
