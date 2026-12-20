@@ -28,6 +28,8 @@ If you are interested in my research, please feel free to contact me via [![Emai
 <div style="max-height: 200px; overflow-y: auto;">
 <ul>
 
+  <li><em>2026.12:</em> 🎉🎉 Our paper <a href="https://arxiv.org/abs/2509.23166">Test-Time Policy Adaptation for Enhanced Multi-Turn Interactions with LLMs</a> (ROSA) has been accepted at <strong>ICLR 2027</strong>.</li>
+
   <li><em>2026.11:</em> We propose <a href="https://arxiv.org/abs/2611.03260">The Cost of Mismatch</a>, which reveals how mismatched data amplifies noise in zeroth-order reinforcement learning and motivates reliable, memory-efficient RLVR optimization, accepted by <strong>NeurIPS 2026</strong>. 🎉🎉</li>
 
   <li><em>2026.10:</em> We propose <a href="https://openreview.net/forum?id=NLBf1woUhz">Diff Diffusion</a>, a diffusion-based approach that predicts edit paths for efficient code editing, accepted by the <strong>NeurIPS 2026 Workshop DiffuLM</strong>. 🎉🎉</li>
@@ -127,13 +129,15 @@ Words & Weights: Streamlining Multi-Turn Interactions via Co-Adaptation
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2025 Workshop MTI-LLM</div><img src='images/ROSA.png' alt="ROSA" width="100%" style="display: block;"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/ROSA.png' alt="ROSA" width="100%" style="display: block;"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Test-Time Policy Adaptation for Enhanced Multi-Turn Interactions with LLMs
 
 
 <strong>Chenxing Wei</strong>, Hong Wang, Ying He, Yao Shu, Fei Yu 
+
+*Previously accepted at the NeurIPS 2025 Workshop MTI-LLM.*
 
 [**Paper**](https://arxiv.org/abs/2509.23166)  |  [**GitHub** ](https://github.com/kithib/ROSA) 
 - <strong>Paradigm (T2PAM):</strong> Proposes a paradigm shifting alignment from offline training to test-time inference, utilizing conversational feedback for real-time policy updates
