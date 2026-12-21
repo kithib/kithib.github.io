@@ -216,7 +216,7 @@ Flexora: Flexible Low-Rank Adaptation for Large Language Models
 - *2023.09* Second-Class Academic Scholarship, *Shenzhen University*
 - *2022.06* First Prize in the TI Cup National Undergraduate Electronics Design Contest, *Nanjing University of Aeronautics and Astronautics*
 - *2021.06* First Prize in the Contemporary Undergraduate Mathematical Contest in Modeling, *Nanjing University of Aeronautics and Astronautics*
-- *2020* Meritorious Winner, COMAP Mathematical Contest in Modeling (MCM)
+- *2020.04* Meritorious Winner, COMAP Mathematical Contest in Modeling (MCM)
 
 <br>
 
@@ -230,7 +230,7 @@ Flexora: Flexible Low-Rank Adaptation for Large Language Models
 <div class="education-separator"></div>
 
 
-- Shenzhen University<img src="images/szu.jpg" alt="SZU Insignia" class="education-logo"/>
+- Shenzhen University<img src="images/szu.jpg" alt="SZU Insignia" class="education-logo education-logo--szu"/>
 
   Master, Computer Science, 2023.09 - 2026.06,
 

@@ -116,6 +116,12 @@ h1:before, .anchor:before {
     object-fit: contain;
 }
 
+.education-logo--szu {
+    // Match NUAA’s visible diameter despite the wider white border in szu.jpg.
+    transform: scale(1.195);
+    clip-path: inset(9%);
+}
+
 .education-separator {
     clear: both;
     height: 1.5rem;
